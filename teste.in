@@ -1,0 +1,60 @@
+&CONTROL
+  calculation = 'scf'
+  prefix = 'ga2o3'
+  outdir = './output_ga2o3/'
+  pseudo_dir = './pseudos/'
+  etot_conv_thr = 1.0e-5
+  forc_conv_thr = 1.0e-4
+
+/
+&SYSTEM
+   ecutwfc          = 24
+   ecutrho          = 480
+   occupations      = 'smearing'
+   degauss          = 0.01
+   ntyp             = 2
+   nat              = 14
+   ibrav            = 0
+/
+&ELECTRONS
+   conv_thr         = 1e-08
+   mixing_beta      = 0.35
+   diagonalization  = 'david'
+   startingwfc      = 'random'
+/
+&IONS
+/
+&CELL
+/
+&FCP
+/
+&RISM
+/
+ATOMIC_SPECIES
+Ga 69.723 Ga.upf
+O 15.999 O.upf
+
+K_POINTS automatic
+4 4 4  0 0 0
+
+CELL_PARAMETERS (angstrom)
+  3.0371000000   0.0000000000   0.0000000000
+  0.0000000000   5.6300087380   -1.3859888959
+  0.0000000000   0.0000000000   36.6420000000
+
+ATOMIC_POSITIONS (angstrom)
+   O    2.720000    3.037000   8.746600
+ O    0.116000    3.037000   8.794600
+Ga    1.317200    1.518200   8.842600
+Ga    4.303000    3.037000   9.747600
+ O    4.258400    1.518500  10.925600
+ O    1.459500    1.518200  10.935600
+Ga    1.415000    3.037000  11.946600
+Ga    4.400400    1.518400  12.614600
+ O    5.602000    3.037000  12.662600
+ O    2.999000    3.037000  12.710600
+ O    4.179700    1.518600  14.456600
+ O    1.576400    1.518700  14.504600
+Ga    2.777000    3.037000 14.552600
+Ga    5.753400    1.831900  15.457600 
+

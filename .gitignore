@@ -1,0 +1,36 @@
+# === Quantum Espresso ===
+# Diretório de "save" principal
+pwscf.save/
+
+# Arquivos binários de dados
+*.wfc
+*.wfc.*
+*.dat
+*.rho
+*.pot
+*.chg
+*.UPF
+
+# Arquivos de log e saída
+*.out
+*.log
+*.err
+*.xml
+
+# Arquivos de dinâmica e fônons
+*.dyn*
+*.axsf
+*.mold
+
+# Diretórios de output (ignora qualquer pasta que comece com 'output_' ou 'run_')
+output_*/
+run_*/
+
+# === Arquivos de Editor (Vim) ===
+*.swp
+*.swo
+.*.swp
+
+# === Outros ===
+# Não adicione os pseudopotenciais, eles devem ser baixados separadamente.
+pseudos/

@@ -1,0 +1,8 @@
+&INPUTPH
+  prefix = 'silicon',
+  outdir = './output_si/',
+  fildyn = 'si.dyn',
+  tr2_ph = 1.0d-14,
+  epsil = .true.
+/
+0.0 0.0 0.0

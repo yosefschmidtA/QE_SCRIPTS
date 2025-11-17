@@ -1,0 +1,11 @@
+--- Iniciando fluxo COMPLETO (HP + FTIR) para prefixo: 
+FeO_afm_U ---
+Usando 40 núcleos.
+Log completo será salvo em: MASTER_LOG.txt
+Hora de Início: Tue Nov  4 09:43:10 -03 2025
+Limpando arquivos antigos...
+--- 1. Preparando input para HP.x (hp-pw.in) ---
+--- 2. Rodando PW.x (para HP.x) ---
+[omicron:32663] 39 more processes have sent help message help-mpi-btl-base.txt / btl:no-nics
+[omicron:32663] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+[omicron:32663] 39 more processes have sent help message help-mpi-api.txt / mpi-abort

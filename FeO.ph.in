@@ -1,0 +1,15 @@
+&INPUTPH
+  prefix = 'aiida',
+  outdir = './output/',
+  fildyn = 'FeO.dyn',
+  tr2_ph = 1.0d-12,
+  epsil = .true.,
+  ldisp = .true.,
+  nq1 = 1,
+  nq2 = 1,
+  nq3 = 1,
+  asr = .true.,
+  alpha_mix(1) = 0.1,
+  zeu = .false.,        
+  zue = .true.
+/

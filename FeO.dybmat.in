@@ -1,0 +1,4 @@
+&input
+  fildyn = 'FeO.dyn1',
+  asr = 'simple'
+/
